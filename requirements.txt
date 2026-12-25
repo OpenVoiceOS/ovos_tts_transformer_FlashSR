@@ -1,2 +1,4 @@
-onnxruntime
 huggingface-hub
+numpy
+onnxruntime
+ovos-plugin-manager>=2.1.1a4

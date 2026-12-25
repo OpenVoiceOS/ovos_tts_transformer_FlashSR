@@ -24,7 +24,7 @@ def required(requirements_file):
 
 def get_version():
     """ Find the version of the package"""
-    version_file = os.path.join(BASEDIR, 'chatterbox_onnx', 'version.py')
+    version_file = os.path.join(BASEDIR, 'ovos_tts_transformer_FlashSR', 'version.py')
     major, minor, build, alpha = (None, None, None, None)
     with open(version_file) as f:
         for line in f:
