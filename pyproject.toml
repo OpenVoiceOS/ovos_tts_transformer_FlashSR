@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,14 +7,14 @@ name = "ovos_tts_transformer_FlashSR"
 dynamic = ["version"]
 description = "FlashSR audio super-resolution TTS transformer for OpenVoiceOS"
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
 requires-python = ">=3.11"
 authors = [{ name = "JarbasAi", email = "jarbasai@mailfence.com" }]
 dependencies = [
     "huggingface-hub",
     "numpy",
     "onnxruntime",
-    "ovos-plugin-manager>=2.1.1a4",
+    "ovos-plugin-manager>=2.1.1a6",
 ]
 
 [project.urls]
