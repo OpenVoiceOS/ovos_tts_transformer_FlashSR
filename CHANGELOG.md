@@ -1,11 +1,12 @@
 # Changelog
 
-## [Unreleased](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/tree/HEAD)
+## [0.0.3a1](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/tree/0.0.3a1) (2026-12-26)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/compare/5f7a5db1df758c8db84d74cb4d2724842d652971...HEAD)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/compare/5f7a5db1df758c8db84d74cb4d2724842d652971...0.0.3a1)
 
 **Merged pull requests:**
 
+- fix: package metadata in pyproject.toml, so that the plugin installs [\#12](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/pull/12) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - chore\(ci\): drop the broken Dependabot config [\#10](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/pull/10) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - docs: rewrite README in Simplified Technical English [\#9](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/pull/9) ([JarbasAl](https://github.com/JarbasAl))
 - docs: standardize NGI0 Commons Fund attribution [\#4](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/pull/4) ([JarbasAl](https://github.com/JarbasAl))
