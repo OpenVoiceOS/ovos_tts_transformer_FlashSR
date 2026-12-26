@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.3a2](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/tree/0.0.3a2) (2026-12-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/compare/0.0.3a1...0.0.3a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#14](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/pull/14) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.3a1](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/tree/0.0.3a1) (2026-12-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR/compare/5f7a5db1df758c8db84d74cb4d2724842d652971...0.0.3a1)
