@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos_tts_transformer_FlashSR"
+dynamic = ["version"]
+description = "FlashSR audio super-resolution TTS transformer for OpenVoiceOS"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "JarbasAi", email = "jarbasai@mailfence.com" }]
+dependencies = [
+    "huggingface-hub",
+    "numpy",
+    "onnxruntime",
+    "ovos-plugin-manager>=2.1.1a6",
+]
+
+[project.urls]
+Homepage = "https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR"
+
+[project.entry-points."opm.transformer.tts"]
+ovos-tts-transformer-FlashSR = "ovos_tts_transformer_FlashSR:FlashSRTTSTransformer"
+
+[tool.setuptools]
+packages = ["ovos_tts_transformer_FlashSR"]
+include-package-data = true
+
+[tool.setuptools.dynamic]
+version = { attr = "ovos_tts_transformer_FlashSR.version.__version__" }

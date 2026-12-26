@@ -51,6 +51,9 @@ defaults to `50`).
 
 ## Requirements
 
+- Python 3.11 or later
+- `ovos-plugin-manager`
+- `numpy`
 - `onnxruntime` (or `onnxruntime-gpu` for CUDA)
 - `huggingface-hub`
 
