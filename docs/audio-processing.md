@@ -60,13 +60,14 @@ The plugin replaces each `.wav` in the input path with `_sr.wav`:
 The match is case-sensitive.
 For a path without `.wav`, the output path is the input path.
 When the plugin can read such a file, it writes WAV data over the input file.
-This applies to a FLAC or AIFF file. To read FLAC, `ovos-plugin-manager` needs the `flac` program.
+This applies to a FLAC or AIFF file, and to a WAV file with another extension, such as `.WAV`.
+To read FLAC, `ovos-plugin-manager` needs the `flac` program.
 
 The plugin cannot read an MP3 or OGG file, so that file plays without a change.
 
 `ovos-audio` also runs the chain on sounds that a client queues with `ovos.audio.queue`.
 `ovos-audio` 1.2.0 uses the topic `mycroft.audio.queue` for this.
-Keep a copy of your FLAC and AIFF sound files when you enable this plugin.
+Before you enable this plugin, keep a copy of each sound file that does not have the lowercase `.wav` extension.
 
 `ovos-audio` does not run the chain on a reply that a client requests as base64 audio.
 

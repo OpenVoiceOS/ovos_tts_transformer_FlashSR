@@ -42,7 +42,9 @@ The first load downloads `onnx/model.onnx` from the Hugging Face repository `Yat
 
 The plugin asks ONNX Runtime for `CUDAExecutionProvider` first and `CPUExecutionProvider` second.
 The package depends on `onnxruntime`.
-To use a CUDA GPU, install `onnxruntime-gpu` and a CUDA runtime.
+To use a CUDA GPU, uninstall `onnxruntime`, then install `onnxruntime-gpu` and a CUDA runtime.
+ONNX Runtime supports only [one of the two packages](https://onnxruntime.ai/docs/get-started/with-python.html) in an environment.
+The plugin metadata still requires `onnxruntime`, so a later install or upgrade of the plugin can add it again.
 
 The plugin reads no keys of its own. `ovos-audio` reads this key in the plugin entry:
 
